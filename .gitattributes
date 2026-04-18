@@ -1,8 +1,12 @@
 # Handle all text files automatically and normalize to LF in the repo
 * text=auto
 
-# Explicitly force CRLF for specific files (e.g., Windows batch files)
+# Explicitly force CRLF for Windows batch files
 *.bat text eol=crlf
+
+# Explicitly force CRLF for markdown/wiki files
+*.md text eol=crlf
+*.markdown text eol=crlf
 
 # Explicitly force LF for shell scripts
 *.sh text eol=lf
